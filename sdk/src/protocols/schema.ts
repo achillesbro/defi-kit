@@ -10,6 +10,7 @@ import * as gearbox from "./gearbox/schema"
 import * as lido from "./lido/schema"
 import * as morphoMarkets from "./morpho/markets/schema"
 import * as morphoVaults from "./morpho/vaults/schema"
+import * as pendle from "./pendle/schema"
 import * as sky from "./sky/schema"
 import * as rocketPool from "./rocketPool/schema"
 import * as spark from "./spark/schema"
@@ -33,6 +34,7 @@ export const eth = {
   lido: lido.eth,
   morphoMarkets: morphoMarkets.eth,
   morphoVaults: morphoVaults.eth,
+  pendle: pendle.eth,
   sky: sky.eth,
   rocket_pool: rocketPool.eth,
   spark: spark.eth,
@@ -59,6 +61,7 @@ export const arb1 = {
   fluid: fluid.arb1,
   morphoMarkets: morphoMarkets.arb1,
   morphoVaults: morphoVaults.arb1,
+  pendle: pendle.arb1,
   uniswap_v3: uniswapV3.arb1,
 } satisfies ProtocolSchemas
 
@@ -77,5 +80,6 @@ export const base = {
   fluid: fluid.base,
   morphoMarkets: morphoMarkets.base,
   morphoVaults: morphoVaults.base,
+  pendle: pendle.base,
   uniswap_v3: uniswapV3.base,
 } satisfies ProtocolSchemas

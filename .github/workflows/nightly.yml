@@ -55,6 +55,8 @@ jobs:
         run: python scripts/morpho_markets.py
       - name: Run morpho_vaults
         run: python scripts/morpho_vaults.py
+      - name: Run pendle
+        run: python scripts/pendle.py
       - name: Run sky
         run: python scripts/sky.py
       - name: Run spark

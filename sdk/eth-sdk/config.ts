@@ -161,6 +161,10 @@ export const contracts = {
       morphoBlue: "0xBBBBBbbBBb9cC5e90e3b3Af64bdAF62C37EEFFCb",
       vault: "0x571BD367471D2202F99CC0317882aC3b0208001a", // Vault v2 Implementation
     },
+    pendle: {
+      // Router proxy, same address on all chains. The ABI only lists the functions used by the kit.
+      routerV4: "0x888888888889758F76e7103c6CbF23ABbF58F946",
+    },
     optimismBridge: {
       optDaiBridge: "0x10E6593CDda8c58a1d0f14C5164B376352a55f2F",
       optGateway: "0x99C9fc46f92E8a1c0deC1b1747d010903E884bE1",
